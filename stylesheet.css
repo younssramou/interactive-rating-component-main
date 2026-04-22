@@ -1,0 +1,127 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(216, 12%, 8%);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.card {
+    background-color: hsl(213, 19%, 18%);
+    border-radius: 10px;
+    height: 25rem;
+    display: grid;
+    align-items: center;
+    padding-left: 1.5rem;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    padding-right: 1.5rem;
+
+}
+
+.star {
+    background-color: hsla(212, 19%, 26%, 0.719);
+    border: 0.7rem solid hsla(212, 19%, 26%, 0.719);
+    border-radius: 20px;
+}
+
+.card h1 {
+    color: white;
+    font-weight: 450;
+}
+
+.card p {
+    color: hsl(217, 12%, 63%);
+}
+
+.rating {
+    display: flex;
+    justify-content: space-between;
+}
+
+.rating button {
+    background: hsla(212, 19%, 26%, 0.719);
+    border: 1px solid hsla(212, 19%, 26%, 0.719);
+    border-radius: 50%;
+    height: 2.6rem;
+    width: 2.6rem;
+    color: hsl(217, 12%, 63%);
+
+
+}
+
+.submit {
+    background-color: hsl(25, 97%, 53%);
+    border: 1px solid hsl(25, 97%, 53%);
+    border-radius: 2rem;
+    height: 3rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    font-family: "Overpass", sans-serif;
+}
+
+.thanks {
+    background-color: hsl(213, 19%, 18%);
+    border-radius: 10px;
+    height: 25rem;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    text-align: center;
+}
+
+.thanks img {
+    width: 9rem;
+}
+
+.thanks output {
+    background-color: hsla(212, 19%, 26%, 0.719);
+    border-radius: 2rem;
+    height: 2.3rem;
+    width: 11rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: hsl(25, 97%, 53%);
+    font-family: "Overpass", sans-serif;
+    font-weight: 300;
+    font-size: 0.9rem;
+}
+
+.thanks h2 {
+    color: white;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 500;
+    font-size: 1.8rem;
+}
+
+.thanks p {
+    color: hsl(217, 12%, 63%);
+    font-family: "Barlow Semi Condensed", sans-serif;
+}
+
+@media screen and (min-width: 1024px) {
+    body {
+        justify-content: center;
+    }
+
+    .card {
+        width: 24rem;
+    }
+
+    .thanks {
+        width: 24rem;
+    }
+}
