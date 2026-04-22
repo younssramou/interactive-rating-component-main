@@ -1,8 +1,13 @@
 const button = document.getElementById("submit")
 let reviewnumber = null;
 button.addEventListener("click", rating)
-function save(num) {
+function save(num, button) {
     reviewnumber = num;
+    document.querySelectorAll('.rating button').forEach(btn => {
+        btn.style.backgroundColor = "";
+
+    })
+    button.style.backgroundColor = "gold";
 }
 
 function rating() {
